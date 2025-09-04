@@ -1,7 +1,7 @@
 {
-  "name": "nikhil-chavan-portfolio",
+  "name": "tejas-navale-portfolio",
   "version": "1.0.0",
-  "description": "Portfolio website for Nikhil Chavan",
+  "description": "Portfolio website for Tejas Navale",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -27,6 +27,6 @@
     "react",
     "portfolio"
   ],
-  "author": "Nikhil Chavan",
+  "author": "Tejas Navale",
   "license": "MIT"
 }

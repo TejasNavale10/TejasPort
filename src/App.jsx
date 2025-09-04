@@ -64,112 +64,146 @@ const Portfolio = () => {
 
   const skills = {
     frontend: [
-      { name: 'React.js', level: 90, icon: '⚛️' },
-      { name: 'JavaScript (ES6+)', level: 88, icon: '🟨' },
-      { name: 'HTML5/CSS3', level: 92, icon: '🎨' },
-      { name: 'Tailwind CSS', level: 85, icon: '💨' },
-      { name: 'Redux Toolkit', level: 80, icon: '🔄' }
+      { name: 'React.js', level: 92, icon: '⚛️' },
+      { name: 'Next.js', level: 88, icon: '🔼' },
+      { name: 'React Native', level: 85, icon: '📱' },
+      { name: 'JavaScript (ES6+)', level: 90, icon: '🟨' },
+      { name: 'HTML/CSS', level: 95, icon: '🎨' },
+      { name: 'Tailwind CSS', level: 90, icon: '💨' },
+      { name: 'jQuery', level: 80, icon: '📜' }
     ],
     backend: [
-      { name: 'Node.js', level: 85, icon: '🟢' },
-      { name: 'Express.js', level: 88, icon: '🚀' },
-      { name: 'RESTful APIs', level: 90, icon: '🔌' },
-      { name: 'Socket.io', level: 75, icon: '⚡' }
+      { name: 'Node.js', level: 88, icon: '🟢' },
+      { name: 'Express.js', level: 90, icon: '🚀' },
+      { name: 'FastAPI', level: 85, icon: '⚡' },
+      { name: 'Django', level: 82, icon: '🐍' },
+      { name: 'RESTful APIs', level: 92, icon: '🔌' }
     ],
     database: [
-      { name: 'MongoDB', level: 85, icon: '🍃' },
-      { name: 'MySQL', level: 70, icon: '🐬' }
+      { name: 'MongoDB', level: 88, icon: '🍃' },
+      { name: 'MySQL', level: 85, icon: '🐬' },
+      { name: 'PostgreSQL', level: 80, icon: '🐘' },
+      { name: 'Firebase', level: 85, icon: '🔥' }
     ],
     tools: [
-      { name: 'Git/GitHub', level: 88, icon: '📁' },
+      { name: 'Git/GitHub', level: 92, icon: '📁' },
       { name: 'VS Code', level: 95, icon: '💻' },
-      { name: 'Postman', level: 85, icon: '📮' },
-      { name: 'Figma', level: 75, icon: '🎨' }
+      { name: 'Postman', level: 88, icon: '📮' },
+      { name: 'Docker', level: 80, icon: '🐳' },
+      { name: 'GraphQL', level: 75, icon: '📊' }
     ]
   };
 
   const projects = [
     {
-      title: 'GreenTrace Agricultural Platform',
-      tech: ['MERN Stack', 'Socket.io', 'RESTful APIs', 'JWT'],
-      period: 'July 2025 – Present',
-      description: 'Revolutionary e-commerce platform connecting farmers with merchants using cutting-edge technology',
+      title: 'AI-Powered Study Assistant',
+      tech: ['Django', 'Python', 'NLP', 'PostgreSQL', 'Docker', 'Machine Learning'],
+      period: 'Dec 2024 – Feb 2025',
+      description: 'NLP-based web application generating personalized quiz questions from lecture notes',
       features: [
-        'Real-time inventory tracking with MongoDB optimization',
-        'Socket.io notification system for instant communication',
-        'Mobile-first React.js design serving 100+ farmers',
-        'Supply chain management with advanced analytics'
+        'Serving 200+ students with personalized learning experience',
+        'Machine learning algorithms improving study efficiency by 35%',
+        'Interactive data visualization dashboards',
+        'Comprehensive security protocols and Docker deployment'
+      ],
+      status: 'Completed',
+      gradient: 'from-purple-400 to-blue-500',
+      metrics: { users: '200+', efficiency: '35%', accuracy: '92%' }
+    },
+    {
+      title: 'Dark Web Scraping System',
+      tech: ['Python', 'Tor', 'BeautifulSoup', 'Selenium', 'Docker', 'MongoDB'],
+      period: 'Nov 2024 – Dec 2024',
+      description: 'Secure local environment for cybersecurity research with comprehensive security protocols',
+      features: [
+        'Engineered secure local environment for cybersecurity research',
+        'Specialized web scraping tools using Python',
+        'Interactive data visualization dashboards',
+        'GraphQL integration for efficient data querying'
+      ],
+      status: 'Completed',
+      gradient: 'from-red-400 to-orange-500',
+      metrics: { security: '99.9%', data: '10GB+', tools: '15+' }
+    },
+    {
+      title: 'Doctor Appointment Booking System',
+      tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'JWT', 'Razorpay API'],
+      period: 'Sep 2024 – Oct 2024',
+      description: 'Full-stack healthcare application with JWT authentication and payment gateway',
+      features: [
+        'JWT authentication for secure user management',
+        'Razorpay payment gateway integration',
+        'Responsive admin dashboard with scheduling algorithms',
+        'Automated notification system via email integration'
+      ],
+      status: 'Completed',
+      gradient: 'from-green-400 to-teal-500',
+      metrics: { uptime: '99.5%', bookings: '500+', rating: '4.9/5' }
+    },
+    {
+      title: 'Mentor-Mentorship Platform',
+      tech: ['MERN Stack', 'Socket.io', 'Redux', 'Real-time Messaging'],
+      period: 'Mar 2025 – Present',
+      description: 'Platform connecting mentors with mentees featuring user matching and progress tracking',
+      features: [
+        'Advanced user matching algorithms',
+        'Real-time messaging with Socket.io',
+        'Progress tracking dashboard for enhanced UX',
+        'Comprehensive analytics and reporting system'
       ],
       status: 'In Development',
-      gradient: 'from-green-400 to-blue-500',
-      metrics: { users: '100+', performance: '95%', uptime: '99.9%' }
-    },
-    {
-      title: 'Finxl Business School Website',
-      tech: ['React.js', 'Node.js', 'MongoDB', 'Express.js'],
-      period: 'Dec 2024 – Feb 2025',
-      description: 'Comprehensive MBA college website with advanced authentication and dynamic content management',
-      features: [
-        'JWT authentication with role-based access control',
-        '40% load time improvement through optimization',
-        'Dynamic content management with Express.js APIs',
-        'Mobile-responsive design with modern UI/UX'
-      ],
-      status: 'Completed',
-      gradient: 'from-purple-400 to-pink-500',
-      metrics: { improvement: '40%', coverage: '95%', users: '500+' }
-    },
-    {
-      title: 'Zeta Blogs Platform',
-      tech: ['MERN Stack', 'Redux Toolkit', 'Google OAuth', 'Multer'],
-      period: 'November 2024',
-      description: 'Full-featured blogging platform with advanced user management and modern UI',
-      features: [
-        'Google OAuth authentication for seamless login',
-        'CRUD operations with image upload using Multer',
-        'Admin dashboard with comprehensive analytics',
-        'Dark mode UI with smooth transitions'
-      ],
-      status: 'Completed',
       gradient: 'from-blue-400 to-cyan-500',
-      metrics: { users: '50+', features: '15+', rating: '4.8/5' }
+      metrics: { matches: '150+', satisfaction: '95%', features: '20+' }
     }
   ];
 
   const experience = [
     {
-      role: 'Full Stack Developer Intern',
-      company: 'Daostreet',
-      location: 'Remote, California USA',
-      period: 'July 2025 – Present',
+      role: 'Software Engineer Intern',
+      company: 'R4C Tech',
+      location: 'Remote',
+      period: 'Mar 2025 – Present',
       achievements: [
-        'Architected "GreenTrace" agricultural platform serving 100+ farmers',
-        'Engineered RESTful APIs with JWT authentication achieving 95% mobile compatibility',
-        'Implemented real-time messaging system using Socket.io for instant communication',
-        'Led cross-functional agile development for successful 3-month MVP delivery'
+        'Developing mentor-mentorship platform with advanced user matching algorithms',
+        'Implementing real-time messaging features using Socket.io for seamless communication',
+        'Creating progress tracking dashboard enhancing user experience by 40%',
+        'Leading development of comprehensive analytics system for platform optimization'
       ],
       color: 'blue'
     },
     {
-      role: 'Full Stack Developer Intern',
-      company: 'Pace-Nexus Pvt. Ltd.',
-      location: 'Remote, Pune India',
-      period: 'December 2024 – February 2025',
+      role: 'React Native Developer Intern',
+      company: 'ViasMobotech',
+      location: 'Remote',
+      period: 'Jan 2025 – Mar 2025',
       achievements: [
-        'Developed responsive web applications achieving 40% performance improvement',
-        'Implemented test-driven development maintaining 95% code coverage',
-        'Collaborated in code reviews and created comprehensive technical documentation',
-        'Contributed to agile development cycles with consistent sprint deliveries'
+        'Developed mobile application for mutual fund tracking using React Native and Redux',
+        'Created 15+ reusable UI components reducing development time by 30%',
+        'Integrated RESTful APIs for real-time financial data with 99.9% uptime',
+        'Implemented state management solutions improving app performance by 25%'
       ],
       color: 'purple'
+    },
+    {
+      role: 'Software Engineer Intern',
+      company: 'OptaCloud',
+      location: 'Remote',
+      period: 'Oct 2024 – Jan 2025',
+      achievements: [
+        'Developed "Hire Expert" and "Become Expert" platform connecting professionals with clients',
+        'Optimized API integration improving load times by 25% through efficient caching',
+        'Implemented comprehensive user authentication and authorization system',
+        'Created responsive design ensuring 95% mobile compatibility across devices'
+      ],
+      color: 'green'
     }
   ];
 
   const achievements = [
-    { icon: Users, title: 'General Secretary, ACES', desc: 'Leading 300+ Computer Engineering Students' },
-    { icon: Award, title: 'Academic Excellence', desc: 'CGPA: 9.36 (FE), 9.27 (SE), 8.64 (TE)' },
-    { icon: Code, title: 'Hackathon Participant', desc: 'Smart India Hackathon & Newton School 24hr' },
-    { icon: Zap, title: 'Performance Optimizer', desc: '40% improvement in web application speed' }
+    { icon: Users, title: 'ACM Club Web Lead', desc: 'Leading web development team, improved engagement by 50%' },
+    { icon: Award, title: 'Academic Excellence', desc: 'CGPA: 9.0 in Information Technology' },
+    { icon: Code, title: 'Hackathon Achiever', desc: 'Top 12/48 teams - Newton School, Rank 22/680 - PCCOE' },
+    { icon: Zap, title: 'Performance Expert', desc: '35% efficiency improvement in AI study assistant' }
   ];
 
   // Typing animation component
@@ -233,7 +267,7 @@ const Portfolio = () => {
           <div className="flex justify-between items-center py-4">
             <div className="text-3xl font-bold">
               <span className="bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent animate-pulse">
-                &lt;NC/&gt;
+                &lt;TN/&gt;
               </span>
             </div>
             
@@ -290,17 +324,29 @@ const Portfolio = () => {
       <section id="hero" className="min-h-screen flex items-center justify-center px-4 sm:px-6 lg:px-8 relative top-28">
         <div className="max-w-6xl mx-auto text-center relative z-10">
           <div className="space-y-8">
-            {/* Animated Profile Circle */}
-            <div className="relative mx-auto w-32 h-32 mb-8 scale-70">
+            {/* Animated Profile Circle with Image */}
+            <div className="relative mx-auto w-40 h-40 mb-8">
               <div className="absolute inset-0 rounded-full bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 animate-spin"></div>
-              <div className="absolute inset-2 rounded-full bg-slate-900 flex items-center justify-center">
-                <Terminal className="w-12 h-12 text-blue-400 animate-pulse" />
+              <div className="absolute inset-2 rounded-full bg-slate-900 flex items-center justify-center overflow-hidden">
+                {/* Replace with your actual image path */}
+                <img 
+                  src="/tejas-image.png"
+                  alt="Tejas Navale" 
+                  className="w-full h-full object-cover"
+                  onError={(e) => {
+                    // Fallback to Terminal icon if image fails to load
+                    e.target.style.display = 'none';
+                    const fallback = document.getElementById('profile-fallback');
+                    if (fallback) fallback.style.display = 'block';
+                  }}
+                />
+                <Terminal id="profile-fallback" className="w-12 h-12 text-blue-400 animate-pulse hidden" />
               </div>
             </div>
 
             <h1 className="text-6xl sm:text-7xl lg:text-8xl font-bold mb-6 tracking-tight">
               <TypingAnimation 
-                texts={['Nikhil Chavan']}
+                texts={['Tejas Navale']}
                 className="bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent"
               />
             </h1>
@@ -308,29 +354,30 @@ const Portfolio = () => {
             <div className="text-2xl sm:text-3xl lg:text-4xl text-slate-300 mb-8 h-16">
               <TypingAnimation 
                 texts={[
+                  'Software Engineer',
+                  'MERN Stack Developer', 
+                  'React Native Expert',
                   'Full Stack Developer',
-                  'MERN Stack Specialist', 
-                  'React.js Expert',
-                  'Node.js Developer',
-                  'Team Leader'
+                  'AI/ML Enthusiast'
                 ]}
                 className="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent font-semibold"
               />
             </div>
 
             <p className="text-xl text-slate-400 mb-12 max-w-3xl mx-auto leading-relaxed">
-              Crafting <span className="text-blue-400 font-semibold">scalable web applications</span> with modern technologies. 
-              Leading <span className="text-purple-400 font-semibold">300+ students</span> while delivering 
-              <span className="text-pink-400 font-semibold"> impactful projects</span> that make a difference.
+              Information Technology graduate specializing in <span className="text-blue-400 font-semibold">FULL stack</span> and 
+              <span className="text-purple-400 font-semibold"> React Native development</span>. Building innovative solutions with 
+              <span className="text-pink-400 font-semibold"> AI/ML integration</span> that impact real users. Currently expanding my expertise in 
+              <span className="text-cyan-400 font-semibold animate-pulse"> ICP Blockchain project development</span>.
             </p>
 
             {/* Animated Stats */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12 max-w-2xl mx-auto">
               {[
-                { number: '6+', label: 'Months Exp', color: 'blue' },
-                { number: '100+', label: 'Farmers Served', color: 'green' },
-                { number: '300+', label: 'Students Led', color: 'purple' },
-                { number: '95%', label: 'Code Coverage', color: 'pink' }
+                { number: '9.0', label: 'CGPA', color: 'blue' },
+                { number: '200+', label: 'Users Served', color: 'green' },
+                { number: '50%', label: 'Engagement Up', color: 'purple' },
+                { number: '35%', label: 'Efficiency Gain', color: 'pink' }
               ].map((stat, i) => (
                 <div key={i} className={`p-4 rounded-xl bg-gradient-to-br from-${stat.color}-500/10 to-${stat.color}-600/5 border border-${stat.color}-500/20 hover:scale-110 transition-all duration-300`}>
                   <div className={`text-2xl font-bold text-${stat.color}-400`}>{stat.number}</div>
@@ -339,7 +386,7 @@ const Portfolio = () => {
               ))}
             </div>
 
-            <div className="flex flex-col sm:flex-row gap-6 justify-center items-cente relative top-10">
+            <div className="flex flex-col sm:flex-row gap-6 justify-center items-center relative top-10">
               <button
                 onClick={() => scrollToSection('projects')}
                 className="group px-10 py-4 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 rounded-xl font-bold text-lg hover:scale-110 hover:shadow-2xl hover:shadow-blue-500/25 transition-all duration-300 relative overflow-hidden"
@@ -382,7 +429,7 @@ const Portfolio = () => {
       </section>
 
       {/* About Section */}
-      <section id="about" className={`py-24 px-4 sm:px-6  relative top-20 lg:px-8 transition-all duration-1000 ${isVisible.about ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
+      <section id="about" className={`py-24 px-4 sm:px-6 relative top-20 lg:px-8 transition-all duration-1000 ${isVisible.about ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
         <div className="max-w-7xl mx-auto">
           <h2 className="text-5xl font-bold mb-16 text-center">
             <span className="bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent relative top-10">
@@ -395,20 +442,18 @@ const Portfolio = () => {
               <div className="relative">
                 <div className="absolute -left-4 top-0 w-1 h-full bg-gradient-to-b from-blue-400 to-purple-400 rounded"></div>
                 <p className="text-xl text-slate-300 leading-relaxed pl-8">
-                  I'm a <span className="text-blue-400 font-semibold">passionate Full Stack Developer</span> with 
-                  6+ months of hands-on experience building production-ready applications. Currently pursuing 
-                  Computer Engineering at PVGCOET Pune while maintaining an 
-                  <span className="text-purple-400 font-semibold"> exceptional academic record</span>.
+                  I'm a <span className="text-blue-400 font-semibold">passionate Software Engineer</span> and recent 
+                  Information Technology graduate with expertise in MERN stack , FULL stack and React Native development. Currently 
+                  pursuing BE from PVGCOET Pune with an outstanding <span className="text-purple-400 font-semibold">9.0 CGPA</span>.
                 </p>
               </div>
               
               <div className="relative">
                 <div className="absolute -left-4 top-0 w-1 h-full bg-gradient-to-b from-purple-400 to-pink-400 rounded"></div>
                 <p className="text-xl text-slate-300 leading-relaxed pl-8">
-                  As <span className="text-pink-400 font-semibold">General Secretary of ACES</span>, I lead a 
-                  vibrant community of 300+ computer engineering students, orchestrating technical events and 
-                  fostering innovation. I believe in creating solutions that 
-                  <span className="text-green-400 font-semibold"> make a real impact</span>.
+                  As <span className="text-pink-400 font-semibold">Web and Design Team Lead at ACM Club</span>, I've 
+                  improved engagement by 50% and mentor junior developers in modern web technologies. I believe in 
+                  building solutions that <span className="text-green-400 font-semibold">create real impact</span> through innovation.
                 </p>
               </div>
 
@@ -431,24 +476,27 @@ const Portfolio = () => {
                   <div className="w-3 h-3 rounded-full bg-red-500"></div>
                   <div className="w-3 h-3 rounded-full bg-yellow-500"></div>
                   <div className="w-3 h-3 rounded-full bg-green-500"></div>
-                  <div className="ml-4 text-slate-400 text-sm">~/nikhil-portfolio</div>
+                  <div className="ml-4 text-slate-400 text-sm">~/tejas-portfolio</div>
                 </div>
                 <div className="p-6 font-mono text-sm">
                   <div className="text-green-400">$ npm run dev</div>
-                  <div className="text-blue-400 mt-2">✓ Local: http://localhost:5173</div>
+                  <div className="text-blue-400 mt-2">✓ Local: http://localhost:3000</div>
                   <div className="text-purple-400">✓ Network: use --host to expose</div>
-                  <div className="text-slate-400 mt-2">ready in 521ms.</div>
+                  <div className="text-slate-400 mt-2">ready in 412ms.</div>
                   <div className="mt-4 text-slate-300">
                     <span className="text-blue-400">const</span> developer = {'{'}
                   </div>
                   <div className="ml-4 text-slate-300">
-                    name: <span className="text-green-400">'Nikhil Chavan'</span>,
+                    name: <span className="text-green-400">'Tejas Navale'</span>,
                   </div>
                   <div className="ml-4 text-slate-300">
-                    role: <span className="text-green-400">'Full Stack Developer'</span>,
+                    role: <span className="text-green-400">'Software Engineer'</span>,
                   </div>
                   <div className="ml-4 text-slate-300">
-                    passion: <span className="text-green-400">'Building Amazing Apps'</span>
+                    cgpa: <span className="text-green-400">9.0</span>,
+                  </div>
+                  <div className="ml-4 text-slate-300">
+                    passion: <span className="text-green-400">'AI-Powered Solutions'</span>
                   </div>
                   <div className="text-slate-300">{'}'}</div>
                   <div className="mt-2 text-blue-400 animate-pulse">▊</div>
@@ -460,7 +508,7 @@ const Portfolio = () => {
       </section>
 
       {/* Experience Section */}
-      <section id="experience" className={`py-24  relative top-20 px-4 sm:px-6 lg:px-8 bg-slate-800/30 transition-all duration-1000 ${isVisible.experience ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
+      <section id="experience" className={`py-24 relative top-20 px-4 sm:px-6 lg:px-8 bg-slate-800/30 transition-all duration-1000 ${isVisible.experience ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
         <div className="max-w-7xl mx-auto">
           <h2 className="text-5xl font-bold mb-16 text-center">
             <span className="bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">
@@ -523,7 +571,7 @@ const Portfolio = () => {
             </span>
           </h2>
           
-          <div className="grid lg:grid-cols-3 gap-8">
+          <div className="grid lg:grid-cols-2 gap-8">
             {projects.map((project, index) => (
               <div key={index} className={`group relative bg-gradient-to-br ${project.gradient} p-0.5 rounded-2xl hover:scale-105 hover:rotate-1 transition-all duration-500`}>
                 <div className="bg-slate-900 rounded-2xl p-8 h-full relative overflow-hidden">
@@ -653,10 +701,10 @@ const Portfolio = () => {
           {/* Coding Languages Showcase */}
           <div className="text-center">
             <h3 className="text-3xl font-bold mb-8 text-slate-300">
-              Programming Languages & Tools
+              Programming Languages & Technologies
             </h3>
             <div className="flex flex-wrap gap-4 justify-center">
-              {['C++', 'JavaScript', 'Java', 'Git', 'GitHub', 'VS Code', 'Postman', 'Insomnia', 'Figma'].map((skill, i) => (
+              {['JavaScript', 'Python', 'Java', 'C++', 'Git', 'Docker', 'GraphQL', 'Firebase', 'Google Cloud Platform'].map((skill, i) => (
                 <div 
                   key={i}
                   className="group px-6 py-3 bg-gradient-to-r from-slate-800 to-slate-700 rounded-xl border border-slate-600 hover:border-blue-500/50 hover:scale-110 hover:rotate-2 transition-all duration-300 cursor-pointer"
@@ -673,9 +721,9 @@ const Portfolio = () => {
           {/* Code Stats */}
           <div className="mt-16 grid md:grid-cols-3 gap-8">
             {[
-              { label: 'Lines of Code', value: '10,000+', icon: Code, color: 'blue' },
-              { label: 'Projects Completed', value: '15+', icon: Globe, color: 'purple' },
-              { label: 'Hours of Coding', value: '∞', icon: Zap, color: 'pink' }
+              { label: 'Lines of Code', value: '15,000+', icon: Code, color: 'blue' },
+              { label: 'Projects Completed', value: '10+', icon: Globe, color: 'purple' },
+              { label: 'Users Impacted', value: '200+', icon: Users, color: 'pink' }
             ].map((stat, i) => (
               <div key={i} className={`text-center p-8 bg-gradient-to-br from-${stat.color}-500/10 to-${stat.color}-600/5 rounded-2xl border border-${stat.color}-500/20 hover:scale-110 transition-all duration-300 group`}>
                 <stat.icon className={`w-12 h-12 text-${stat.color}-400 mx-auto mb-4 group-hover:animate-bounce`} />
@@ -697,14 +745,14 @@ const Portfolio = () => {
           </h2>
           <p className="text-xl text-slate-300 mb-16 max-w-3xl mx-auto leading-relaxed">
             Ready to turn your ideas into reality? I'm passionate about creating 
-            <span className="text-blue-400 font-semibold"> innovative solutions</span> that make a difference. 
+            <span className="text-blue-400 font-semibold"> innovative AI-powered solutions</span> that make a difference. 
             Let's collaborate and build the future together!
           </p>
           
           {/* Contact Cards */}
           <div className="grid md:grid-cols-2 gap-8 mb-16">
             <a
-              href="mailto:nikchavan954@gmail.com"
+              href="mailto:ias.tejasnavale10@gmail.com"
               className="group relative p-8 bg-gradient-to-br from-blue-500/10 to-purple-500/10 rounded-2xl border border-blue-500/20 hover:border-blue-400/50 hover:scale-105 hover:shadow-2xl hover:shadow-blue-500/20 transition-all duration-500"
             >
               <div className="flex items-center gap-6">
@@ -714,7 +762,7 @@ const Portfolio = () => {
                 <div className="text-left">
                   <div className="text-xl font-bold text-white mb-1">Email Me</div>
                   <div className="text-slate-400 group-hover:text-blue-400 transition-colors">
-                    nikchavan954@gmail.com
+                    ias.tejasnavale10@gmail.com
                   </div>
                 </div>
               </div>
@@ -722,7 +770,7 @@ const Portfolio = () => {
             </a>
             
             <a
-              href="tel:+917757047262"
+              href="tel:+918600194737"
               className="group relative p-8 bg-gradient-to-br from-green-500/10 to-blue-500/10 rounded-2xl border border-green-500/20 hover:border-green-400/50 hover:scale-105 hover:shadow-2xl hover:shadow-green-500/20 transition-all duration-500"
             >
               <div className="flex items-center gap-6">
@@ -732,7 +780,7 @@ const Portfolio = () => {
                 <div className="text-left">
                   <div className="text-xl font-bold text-white mb-1">Call Me</div>
                   <div className="text-slate-400 group-hover:text-green-400 transition-colors">
-                    +91 7757047262
+                    +91 8600194737
                   </div>
                 </div>
               </div>
@@ -741,20 +789,50 @@ const Portfolio = () => {
           </div>
           
           {/* Social Links */}
-          <div className="flex justify-center gap-8">
+          <div className="flex justify-center gap-6 flex-wrap">
+            {/* GitHub Link */}
             <a
-              href="https://linkedin.com/in/nikhil-chavan–795798256"
-              className="group flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-500 hover:to-blue-600 rounded-xl transition-all duration-300 hover:scale-110 hover:shadow-2xl hover:shadow-blue-500/30"
+              href="https://github.com/TejasNavale10"
+              className="group relative flex items-center gap-4 px-8 py-4 bg-gradient-to-br from-slate-800 to-slate-900 rounded-2xl transition-all duration-500 hover:scale-110 hover:shadow-2xl hover:shadow-blue-500/20 border border-slate-700/50 hover:border-blue-500/50 overflow-hidden"
             >
-              <Linkedin className="w-6 h-6 group-hover:animate-bounce" />
-              <span className="font-semibold">LinkedIn</span>
+              <div className="absolute inset-0 bg-gradient-to-r from-blue-500/5 to-purple-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+              <div className="relative z-10 flex items-center gap-3">
+                <div className="p-2 bg-slate-700/50 rounded-lg group-hover:bg-blue-500/20 transition-colors duration-300">
+                  <Github className="w-6 h-6 text-slate-300 group-hover:text-white group-hover:animate-bounce" />
+                </div>
+                <span className="font-semibold text-slate-200 group-hover:text-white transition-colors">GitHub</span>
+              </div>
+              <div className="absolute -bottom-1 -right-1 w-4 h-4 bg-blue-500 rounded-full opacity-0 group-hover:opacity-100 group-hover:animate-ping"></div>
             </a>
+
+            {/* LeetCode Link */}
             <a
-              href="https://github.com/nikhilchavan2004"
-              className="group flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-slate-700 to-slate-800 hover:from-slate-600 hover:to-slate-700 rounded-xl transition-all duration-300 hover:scale-110 hover:shadow-2xl hover:shadow-slate-500/30"
+              href="https://leetcode.com/u/TejasNavale10/"
+              className="group relative flex items-center gap-4 px-8 py-4 bg-gradient-to-br from-orange-700/20 to-orange-600/10 rounded-2xl transition-all duration-500 hover:scale-110 hover:shadow-2xl hover:shadow-orange-500/30 border border-orange-600/30 hover:border-orange-400/50 overflow-hidden"
             >
-              <Github className="w-6 h-6 group-hover:animate-spin" />
-              <span className="font-semibold">GitHub</span>
+              <div className="absolute inset-0 bg-gradient-to-r from-orange-500/5 to-amber-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+              <div className="relative z-10 flex items-center gap-3">
+                <div className="p-2 bg-orange-700/30 rounded-lg group-hover:bg-orange-500/30 transition-colors duration-300">
+                  <Code className="w-6 h-6 text-amber-300 group-hover:text-white group-hover:animate-pulse" />
+                </div>
+                <span className="font-semibold text-amber-200 group-hover:text-white transition-colors">LeetCode</span>
+              </div>
+              <div className="absolute -bottom-1 -right-1 w-4 h-4 bg-amber-500 rounded-full opacity-0 group-hover:opacity-100 group-hover:animate-ping"></div>
+            </a>
+
+            {/* LinkedIn Link - Fixed URL */}
+            <a
+              href="https://www.linkedin.com/in/tejas-navale-86b686235"
+              className="group relative flex items-center gap-4 px-8 py-4 bg-gradient-to-br from-blue-800/20 to-blue-700/10 rounded-2xl transition-all duration-500 hover:scale-110 hover:shadow-2xl hover:shadow-blue-500/30 border border-blue-600/30 hover:border-blue-400/50 overflow-hidden"
+            >
+              <div className="absolute inset-0 bg-gradient-to-r from-blue-500/5 to-cyan-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+              <div className="relative z-10 flex items-center gap-3">
+                <div className="p-2 bg-blue-700/30 rounded-lg group-hover:bg-blue-500/30 transition-colors duration-300">
+                  <Linkedin className="w-6 h-6 text-blue-300 group-hover:text-white group-hover:animate-bounce" />
+                </div>
+                <span className="font-semibold text-blue-200 group-hover:text-white transition-colors">LinkedIn</span>
+              </div>
+              <div className="absolute -bottom-1 -right-1 w-4 h-4 bg-cyan-500 rounded-full opacity-0 group-hover:opacity-100 group-hover:animate-ping"></div>
             </a>
           </div>
 
@@ -764,11 +842,11 @@ const Portfolio = () => {
               Ready to Start Your Next Project?
             </h3>
             <p className="text-slate-300 mb-6">
-              I'm currently available for freelance work and exciting opportunities. 
-              Let's discuss how we can bring your vision to life!
+              I'm currently available for internships and exciting opportunities. 
+              Let's discuss how we can bring your vision to life with cutting-edge technology!
             </p>
             <button 
-              onClick={() => window.open('mailto:nikchavan954@gmail.com', '_blank')}
+              onClick={() => window.open('mailto:ias.tejasnavale10@gmail.com', '_blank')}
               className="px-8 py-3 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 rounded-xl font-bold hover:scale-110 hover:shadow-xl transition-all duration-300"
             >
               Start a Conversation
@@ -783,19 +861,20 @@ const Portfolio = () => {
           <div className="text-center mb-8">
             <div className="text-3xl font-bold mb-4">
               <span className="bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">
-                &lt;NC/&gt;
+                &lt;TN/&gt;
               </span>
             </div>
             <p className="text-slate-400 mb-6">
-              Crafted with ❤️ using React.js, Tailwind CSS
+              Crafted with ❤️ using React.js, Tailwind CSS & Next.js
             </p>
             
             {/* Footer Links */}
             <div className="flex justify-center gap-8 mb-8">
               {[
-                { href: 'mailto:nikchavan954@gmail.com', icon: Mail, label: 'Email' },
-                { href: 'https://github.com/nikhilchavan2004', icon: Github, label: 'GitHub' },
-                { href: 'https://linkedin.com/in/nikhil-chavan–795798256', icon: Linkedin, label: 'LinkedIn' },
+                { href: 'mailto:ias.tejasnavale10@gmail.com', icon: Mail, label: 'Email' },
+                { href: 'https://github.com/TejasNavale10', icon: Github, label: 'GitHub' },
+                { href: 'https://leetcode.com/u/TejasNavale10/', icon: Code, label: 'LeetCode' },
+                { href: 'https://www.linkedin.com/in/tejas-navale-86b686235', icon: Linkedin, label: 'LinkedIn' }
               ].map((link, i) => (
                 <a
                   key={i}
@@ -810,8 +889,8 @@ const Portfolio = () => {
           
           <div className="border-t border-slate-700/50 pt-8 text-center">
             <p className="text-slate-500">
-              &copy; 2025 Nikhil Chavan. All rights reserved. | 
-              <span className="text-blue-400"> Open for opportunities</span>
+              &copy; 2025 Tejas Navale. All rights reserved. | 
+              <span className="text-blue-400"> Open for internships & opportunities</span>
             </p>
           </div>
         </div>
